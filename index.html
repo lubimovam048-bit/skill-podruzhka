@@ -37,6 +37,12 @@
   .note{background:var(--blush);border-radius:22px;padding:28px;margin:40px 0 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
   .note h3{font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:600;margin-bottom:8px}
   .note p{font-size:14px;color:#5a4a4e}
+  .prompt{margin:0 0 18px;background:var(--blush);border-radius:14px;padding:12px 12px 10px}
+  .prompt .pl{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--rose-dark);margin-bottom:6px}
+  .prompt pre{white-space:pre-wrap;font-family:inherit;font-size:13px;line-height:1.45;color:#4a3a3e;max-height:150px;overflow:auto}
+  .copy{margin-top:8px;width:100%;border:1px solid var(--rose);background:#fff;color:var(--rose-dark);font:600 13px Manrope,sans-serif;border-radius:999px;padding:8px;cursor:pointer;transition:background .2s}
+  .copy:hover{background:#fff4f6}
+  .copy.ok{background:var(--rose);color:#fff}
   footer{text-align:center;font-size:13px;color:var(--muted);padding:32px 0 56px}
 </style>
 </head>
@@ -56,8 +62,9 @@
       <ol>
         <li>Скачайте архив.</li>
         <li>claude.ai → Настройки → Возможности → Skills → «Загрузить скилл».</li>
-        <li>Включите его и напишите «привет».</li>
+        <li>Включите его, откройте новый чат и отправьте текст ниже.</li>
       </ol>
+      <div class="prompt"><div class="pl">Что написать первым сообщением</div><pre>Включи скилл «Подружка» и с этого сообщения общайся со мной как Подружка: на «ты», коротко, как в переписке с близкой подругой. Ничего не объясняй про настройку — просто начни с «привет-привет! рассказывай, что у тебя».</pre><button class="copy" type="button">Скопировать</button></div>
       <a class="btn" href="downloads/podruzhka_claude.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>Скачать</a>
       <p class="size" data-size="podruzhka_claude.zip"></p>
     </article>
@@ -67,9 +74,10 @@
       <p class="sub">Свой GPT: инструкция + 6 файлов знаний.</p>
       <ol>
         <li>Скачайте и распакуйте архив.</li>
-        <li>ChatGPT → GPTs → «Создать» → «Настроить».</li>
-        <li>Всё по шагам — в файле KAK_NASTROIT внутри.</li>
+        <li><b>Быстро:</b> в новом чате прикрепите instrukciya_dlya_GPT.txt и 6 файлов из znaniya, отправьте текст ниже.</li>
+        <li><b>Свой GPT по ссылке:</b> по шагам из KAK_NASTROIT.</li>
       </ol>
+      <div class="prompt"><div class="pl">Что написать первым сообщением</div><pre>Я прикрепила файлы скилла «Подружка». Прочитай instrukciya_dlya_GPT.txt и все файлы знаний, ничего не пересказывай и с этого сообщения отвечай мне как Подружка: на «ты», коротко, как в переписке с близкой подругой, строго по этим правилам. Файлы — твоя база: сверяйся с ними перед каждым советом. Начни с «привет-привет! рассказывай, что у тебя».</pre><button class="copy" type="button">Скопировать</button></div>
       <a class="btn" href="downloads/podruzhka_chatgpt.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>Скачать</a>
       <p class="size" data-size="podruzhka_chatgpt.zip"></p>
     </article>
@@ -79,9 +87,10 @@
       <p class="sub">Свой Gem: инструкция + файлы знаний.</p>
       <ol>
         <li>Скачайте и распакуйте архив.</li>
-        <li>gemini.google.com → Gems → «Новый Gem».</li>
-        <li>Вставьте инструкцию, добавьте файлы.</li>
+        <li><b>Быстро:</b> в новом чате прикрепите instrukciya.txt и 6 файлов из znaniya, отправьте текст ниже.</li>
+        <li><b>Свой Gem по ссылке:</b> по шагам из KAK_NASTROIT.</li>
       </ol>
+      <div class="prompt"><div class="pl">Что написать первым сообщением</div><pre>Я прикрепила файлы скилла «Подружка». Прочитай instrukciya.txt и все файлы знаний, ничего не пересказывай и с этого сообщения отвечай мне как Подружка: на «ты», коротко, как в переписке с близкой подругой, строго по этим правилам. Файлы — твоя база: сверяйся с ними перед каждым советом. Начни с «привет-привет! рассказывай, что у тебя».</pre><button class="copy" type="button">Скопировать</button></div>
       <a class="btn" href="downloads/podruzhka_gemini.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>Скачать</a>
       <p class="size" data-size="podruzhka_gemini.zip"></p>
     </article>
@@ -91,9 +100,10 @@
       <p class="sub">Облегчённая версия для любого чата без своих ботов.</p>
       <ol>
         <li>Скачайте и распакуйте архив.</li>
-        <li>В новом чате прикрепите 3 файла.</li>
-        <li>Первым сообщением вставьте текст из START.</li>
+        <li>В новом чате прикрепите START.txt и 3 файла из fajly.</li>
+        <li>Отправьте текст ниже. В каждом новом чате — заново.</li>
       </ol>
+      <div class="prompt"><div class="pl">Что написать первым сообщением</div><pre>Я прикрепила файл START.txt и 3 файла скилла «Подружка». Прочитай START.txt — это твоя настройка, — и файлы, ничего не пересказывай и с этого сообщения отвечай мне как Подружка: на «ты», коротко, как в переписке с близкой подругой, строго по этим правилам. Начни с «привет-привет! рассказывай, что у тебя».</pre><button class="copy" type="button">Скопировать</button></div>
       <a class="btn" href="downloads/podruzhka_deepseek.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>Скачать</a>
       <p class="size" data-size="podruzhka_deepseek.zip"></p>
     </article>
@@ -108,6 +118,12 @@
   <footer>Скилл-подружка</footer>
 </div>
 <script>
+  document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',()=>{
+    const t=b.previousElementSibling.textContent;
+    const done=()=>{b.textContent='Скопировано ✓';b.classList.add('ok');setTimeout(()=>{b.textContent='Скопировать';b.classList.remove('ok')},1800)};
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done)}
+    else{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();done()}
+  }));
   fetch('version.json',{cache:'no-store'}).then(r=>r.json()).then(v=>{
     document.getElementById('ver').textContent=v.version;
     document.querySelectorAll('[data-size]').forEach(el=>{
