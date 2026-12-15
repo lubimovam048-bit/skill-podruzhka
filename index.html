@@ -51,6 +51,14 @@
   .hist li{display:grid;grid-template-columns:150px 1fr;gap:12px;font-size:13px;padding:8px 0;border-top:1px solid var(--line)}
   .hist li b{font-weight:600;color:var(--ink)}
   .hist li span{color:#5a4a4e}
+  .link{display:grid;grid-template-columns:1fr 1.2fr;gap:24px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;margin-top:20px}
+  .link h2{font-family:"Cormorant Garamond",serif;font-size:36px;font-weight:600;margin-bottom:8px}
+  .link .tag{margin-bottom:14px}
+  .link p{font-size:14px;color:#5a4a4e;margin-bottom:8px}
+  .link .small{font-size:12px;color:var(--muted)}
+  .prompt.big{margin:0}
+  .prompt.big pre{max-height:220px}
+  @media(max-width:720px){.link{grid-template-columns:1fr}}
   footer{text-align:center;font-size:13px;color:var(--muted);padding:32px 0 56px}
 </style>
 </head>
@@ -115,6 +123,17 @@
       <a class="btn" href="downloads/podruzhka_deepseek.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>Скачать</a>
       <p class="size" data-size="podruzhka_deepseek.zip"></p>
     </article>
+  </section>
+
+  <section class="link">
+    <div class="ltxt">
+      <span class="tag">Без скачивания</span>
+      <h2>По ссылке</h2>
+      <p>Для нейронок, которые умеют открывать ссылки: ChatGPT, Claude с веб-поиском, Gemini. Скопируйте текст и отправьте в новый чат — подружка сама прочитает актуальную версию с этой страницы. Каждый новый чат — заново, зато всегда свежая версия.</p>
+      <p class="small">Держится чуть хуже, чем с файлами: если начнёт отвечать «как обычный бот», напишите «перечитай настройку по ссылке».</p>
+    </div>
+    <div class="prompt big"><div class="pl">Что написать в новом чате</div><pre>Открой и прочитай целиком эту ссылку — это твоя настройка: https://lubimovam048-bit.github.io/skill-podruzhka/tekst/podruzhka.txt
+Сделай всё, что там написано: сразу прочитай части «Обучение владелицы» и «Голос» по ссылкам из оглавления, остальные открывай, когда понадобятся. Ничего не пересказывай и с этого сообщения отвечай мне как Подружка: на «ты», коротко, как в переписке с близкой подругой. Начни с «привет-привет! рассказывай, что у тебя».</pre><button class="copy" type="button">Скопировать</button></div>
   </section>
 
   <section class="note">
