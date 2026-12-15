@@ -43,6 +43,14 @@
   .copy{margin-top:8px;width:100%;border:1px solid var(--rose);background:#fff;color:var(--rose-dark);font:600 13px Manrope,sans-serif;border-radius:999px;padding:8px;cursor:pointer;transition:background .2s}
   .copy:hover{background:#fff4f6}
   .copy.ok{background:var(--rose);color:#fff}
+  .hist{margin:0 0 24px;border:1px solid var(--line);border-radius:18px;background:#fff;padding:4px 20px}
+  .hist summary{cursor:pointer;padding:14px 0;font-weight:600;font-size:14px;color:var(--muted);list-style:none}
+  .hist summary::-webkit-details-marker{display:none}
+  .hist summary::after{content:" ▾"}
+  .hist ul{list-style:none;padding:0 0 14px}
+  .hist li{display:grid;grid-template-columns:150px 1fr;gap:12px;font-size:13px;padding:8px 0;border-top:1px solid var(--line)}
+  .hist li b{font-weight:600;color:var(--ink)}
+  .hist li span{color:#5a4a4e}
   footer{text-align:center;font-size:13px;color:var(--muted);padding:32px 0 56px}
 </style>
 </head>
@@ -52,7 +60,7 @@
     <span class="tag">Скилл для нейросетей</span>
     <h1>Скилл-<em>подружка</em></h1>
     <p class="lead">Дерзкая и тёплая подружка, которая знает толк в мужчинах. Разбирает переписку, подсказывает, что ответить, и держит за руку, когда больно.</p>
-    <p class="ver">Актуальная версия: <b id="ver">—</b></p>
+    <p class="ver">Обновлено: <b id="ver">—</b></p>
   </header>
 
   <section class="grid">
@@ -71,10 +79,10 @@
 
     <article class="card">
       <h2>ChatGPT</h2>
-      <p class="sub">Свой GPT: инструкция + 6 файлов знаний.</p>
+      <p class="sub">Свой GPT: инструкция + 7 файлов знаний.</p>
       <ol>
         <li>Скачайте и распакуйте архив.</li>
-        <li><b>Быстро:</b> в новом чате прикрепите instrukciya_dlya_GPT.txt и 6 файлов из znaniya, отправьте текст ниже.</li>
+        <li><b>Быстро:</b> в новом чате прикрепите instrukciya_dlya_GPT.txt и 7 файлов из znaniya, отправьте текст ниже.</li>
         <li><b>Свой GPT по ссылке:</b> по шагам из KAK_NASTROIT.</li>
       </ol>
       <div class="prompt"><div class="pl">Что написать первым сообщением</div><pre>Я прикрепила файлы скилла «Подружка». Прочитай instrukciya_dlya_GPT.txt и все файлы знаний, ничего не пересказывай и с этого сообщения отвечай мне как Подружка: на «ты», коротко, как в переписке с близкой подругой, строго по этим правилам. Файлы — твоя база: сверяйся с ними перед каждым советом. Начни с «привет-привет! рассказывай, что у тебя».</pre><button class="copy" type="button">Скопировать</button></div>
@@ -87,7 +95,7 @@
       <p class="sub">Свой Gem: инструкция + файлы знаний.</p>
       <ol>
         <li>Скачайте и распакуйте архив.</li>
-        <li><b>Быстро:</b> в новом чате прикрепите instrukciya.txt и 6 файлов из znaniya, отправьте текст ниже.</li>
+        <li><b>Быстро:</b> в новом чате прикрепите instrukciya.txt и 7 файлов из znaniya, отправьте текст ниже.</li>
         <li><b>Свой Gem по ссылке:</b> по шагам из KAK_NASTROIT.</li>
       </ol>
       <div class="prompt"><div class="pl">Что написать первым сообщением</div><pre>Я прикрепила файлы скилла «Подружка». Прочитай instrukciya.txt и все файлы знаний, ничего не пересказывай и с этого сообщения отвечай мне как Подружка: на «ты», коротко, как в переписке с близкой подругой, строго по этим правилам. Файлы — твоя база: сверяйся с ними перед каждым советом. Начни с «привет-привет! рассказывай, что у тебя».</pre><button class="copy" type="button">Скопировать</button></div>
@@ -100,10 +108,10 @@
       <p class="sub">Облегчённая версия для любого чата без своих ботов.</p>
       <ol>
         <li>Скачайте и распакуйте архив.</li>
-        <li>В новом чате прикрепите START.txt и 3 файла из fajly.</li>
+        <li>В новом чате прикрепите START.txt и 4 файла из fajly.</li>
         <li>Отправьте текст ниже. В каждом новом чате — заново.</li>
       </ol>
-      <div class="prompt"><div class="pl">Что написать первым сообщением</div><pre>Я прикрепила файл START.txt и 3 файла скилла «Подружка». Прочитай START.txt — это твоя настройка, — и файлы, ничего не пересказывай и с этого сообщения отвечай мне как Подружка: на «ты», коротко, как в переписке с близкой подругой, строго по этим правилам. Начни с «привет-привет! рассказывай, что у тебя».</pre><button class="copy" type="button">Скопировать</button></div>
+      <div class="prompt"><div class="pl">Что написать первым сообщением</div><pre>Я прикрепила файл START.txt и 4 файла скилла «Подружка». Прочитай START.txt — это твоя настройка, — и файлы, ничего не пересказывай и с этого сообщения отвечай мне как Подружка: на «ты», коротко, как в переписке с близкой подругой, строго по этим правилам. Начни с «привет-привет! рассказывай, что у тебя».</pre><button class="copy" type="button">Скопировать</button></div>
       <a class="btn" href="downloads/podruzhka_deepseek.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>Скачать</a>
       <p class="size" data-size="podruzhka_deepseek.zip"></p>
     </article>
@@ -114,6 +122,8 @@
     <div><h3>Безопасность</h3><p>Если речь о насилии, угрозах или мыслях причинить себе вред, подружка перестаёт шутить и подсказывает, куда обратиться. Она не заменяет специалиста.</p></div>
     <div><h3>Обновления</h3><p>Архивы на этой странице всегда актуальные. Чтобы обновить подружку, скачайте архив заново и замените файлы.</p></div>
   </section>
+
+  <details class="hist"><summary>История обновлений</summary><ul id="hist"></ul></details>
 
   <footer>Скилл-подружка</footer>
 </div>
@@ -129,6 +139,10 @@
     document.querySelectorAll('[data-size]').forEach(el=>{
       const kb=v.sizes&&v.sizes[el.dataset.size]; if(kb) el.textContent='zip, '+kb+' КБ';
     });
+    const ul=document.getElementById('hist');
+    (v.history||[]).forEach(h=>{const li=document.createElement('li');
+      const b=document.createElement('b');b.textContent=h.version;const sp=document.createElement('span');sp.textContent=h.note;
+      li.append(b,sp);ul.append(li);});
   }).catch(()=>{});
 </script>
 </body>
