@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Скилл-подружка</title>
+<meta name="description" content="Подружка, которая знает толк в мужчинах. Архивы скилла для Claude, ChatGPT, Gemini и DeepSeek.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#fbf6f3; --ink:#2a1f22; --muted:#7d6a6e; --line:#ecdcd8;
+    --rose:#c9637a; --rose-dark:#a94c62; --card:#ffffff; --blush:#f6e4e2;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  header{padding:88px 0 56px;text-align:center}
+  .tag{display:inline-block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--rose-dark);border:1px solid var(--line);border-radius:999px;padding:6px 14px;margin-bottom:28px;background:#fff}
+  h1{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(48px,8vw,88px);line-height:1;letter-spacing:-.01em}
+  h1 em{font-style:italic;color:var(--rose)}
+  .lead{max-width:560px;margin:24px auto 0;font-size:18px;color:var(--muted)}
+  .ver{margin-top:20px;font-size:14px;color:var(--muted)}
+  .ver b{color:var(--ink);font-weight:600}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;padding-bottom:24px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px 24px 24px;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
+  .card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(169,76,98,.35)}
+  .card h2{font-family:"Cormorant Garamond",serif;font-size:32px;font-weight:600;line-height:1.1}
+  .card .sub{font-size:14px;color:var(--muted);margin:6px 0 18px;min-height:42px}
+  .card ol{font-size:14px;padding-left:18px;margin-bottom:22px;flex:1}
+  .card li{margin-bottom:6px}
+  .btn{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--rose);color:#fff;text-decoration:none;font-weight:600;font-size:15px;border-radius:999px;padding:13px 18px;transition:background .2s ease}
+  .btn:hover{background:var(--rose-dark)}
+  .btn svg{width:16px;height:16px}
+  .size{text-align:center;font-size:12px;color:var(--muted);margin-top:8px}
+  .note{background:var(--blush);border-radius:22px;padding:28px;margin:40px 0 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+  .note h3{font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:600;margin-bottom:8px}
+  .note p{font-size:14px;color:#5a4a4e}
+  footer{text-align:center;font-size:13px;color:var(--muted);padding:32px 0 56px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="tag">Скилл для нейросетей</span>
+    <h1>Скилл-<em>подружка</em></h1>
+    <p class="lead">Дерзкая и тёплая подружка, которая знает толк в мужчинах. Разбирает переписку, подсказывает, что ответить, и держит за руку, когда больно.</p>
+    <p class="ver">Актуальная версия: <b id="ver">—</b></p>
+  </header>
+
+  <section class="grid">
+    <article class="card">
+      <h2>Claude</h2>
+      <p class="sub">Скилл целиком: инструкция и справочники.</p>
+      <ol>
+        <li>Скачайте архив.</li>
+        <li>claude.ai → Настройки → Возможности → Skills → «Загрузить скилл».</li>
+        <li>Включите его и напишите «привет».</li>
+      </ol>
+      <a class="btn" href="downloads/podruzhka_claude.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>Скачать</a>
+      <p class="size" data-size="podruzhka_claude.zip"></p>
+    </article>
+
+    <article class="card">
+      <h2>ChatGPT</h2>
+      <p class="sub">Свой GPT: инструкция + 6 файлов знаний.</p>
+      <ol>
+        <li>Скачайте и распакуйте архив.</li>
+        <li>ChatGPT → GPTs → «Создать» → «Настроить».</li>
+        <li>Всё по шагам — в файле KAK_NASTROIT внутри.</li>
+      </ol>
+      <a class="btn" href="downloads/podruzhka_chatgpt.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>Скачать</a>
+      <p class="size" data-size="podruzhka_chatgpt.zip"></p>
+    </article>
+
+    <article class="card">
+      <h2>Gemini</h2>
+      <p class="sub">Свой Gem: инструкция + файлы знаний.</p>
+      <ol>
+        <li>Скачайте и распакуйте архив.</li>
+        <li>gemini.google.com → Gems → «Новый Gem».</li>
+        <li>Вставьте инструкцию, добавьте файлы.</li>
+      </ol>
+      <a class="btn" href="downloads/podruzhka_gemini.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>Скачать</a>
+      <p class="size" data-size="podruzhka_gemini.zip"></p>
+    </article>
+
+    <article class="card">
+      <h2>DeepSeek и другие</h2>
+      <p class="sub">Облегчённая версия для любого чата без своих ботов.</p>
+      <ol>
+        <li>Скачайте и распакуйте архив.</li>
+        <li>В новом чате прикрепите 3 файла.</li>
+        <li>Первым сообщением вставьте текст из START.</li>
+      </ol>
+      <a class="btn" href="downloads/podruzhka_deepseek.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>Скачать</a>
+      <p class="size" data-size="podruzhka_deepseek.zip"></p>
+    </article>
+  </section>
+
+  <section class="note">
+    <div><h3>Что умеет</h3><p>Разбор переписки и «что ответить», анкеты для знакомств, первые свидания, когда он пропал, расставания, ломка. Говорит как подруга, а не как психолог.</p></div>
+    <div><h3>Безопасность</h3><p>Если речь о насилии, угрозах или мыслях причинить себе вред, подружка перестаёт шутить и подсказывает, куда обратиться. Она не заменяет специалиста.</p></div>
+    <div><h3>Обновления</h3><p>Архивы на этой странице всегда актуальные. Чтобы обновить подружку, скачайте архив заново и замените файлы.</p></div>
+  </section>
+
+  <footer>Скилл-подружка</footer>
+</div>
+<script>
+  fetch('version.json',{cache:'no-store'}).then(r=>r.json()).then(v=>{
+    document.getElementById('ver').textContent=v.version;
+    document.querySelectorAll('[data-size]').forEach(el=>{
+      const kb=v.sizes&&v.sizes[el.dataset.size]; if(kb) el.textContent='zip, '+kb+' КБ';
+    });
+  }).catch(()=>{});
+</script>
+</body>
+</html>
