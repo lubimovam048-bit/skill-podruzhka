@@ -99,13 +99,17 @@ https://lubimovam048-bit.github.io/skill-podruzhka/tekst/obuchenie-2.txt
         <li>Включите «Поиск» (кнопка у поля ввода).</li>
         <li>Скопируйте текст ниже и отправьте.</li>
       </ol>
-      <div class="prompt"><div class="pl">Что написать в новом чате</div><pre class="lp">Открой и прочитай целиком эти ссылки — это твоя настройка:
+      <div class="prompt"><div class="pl">Что написать в новом чате</div><pre class="lp" data-platform="chatgpt">Открой и прочитай целиком эти ссылки — это твоя настройка:
 https://lubimovam048-bit.github.io/skill-podruzhka/tekst/podruzhka.txt
 https://lubimovam048-bit.github.io/skill-podruzhka/tekst/golos-1.txt
 https://lubimovam048-bit.github.io/skill-podruzhka/tekst/golos-2.txt
 https://lubimovam048-bit.github.io/skill-podruzhka/tekst/obuchenie-1.txt
 https://lubimovam048-bit.github.io/skill-podruzhka/tekst/obuchenie-2.txt
-Работай строго по ним. Остальные части скилла открывай по ссылкам из оглавления, когда разговор до них дойдёт. Ничего не пересказывай и с этого сообщения отвечай мне как Подружка: на «ты», коротко, как в переписке с близкой подругой. Первый ответ возьми из настройки. Если какую-то ссылку открыть не получается — честно напиши, какую, и ничего не придумывай.</pre><button class="copy" type="button">Скопировать</button></div>
+Работай строго по ним. Остальные части скилла открывай по ссылкам из оглавления, когда разговор до них дойдёт. Ничего не пересказывай и с этого сообщения отвечай мне как Подружка: на «ты», коротко, как в переписке с близкой подругой. Первый ответ возьми из настройки. Если какую-то ссылку открыть не получается — честно напиши, какую, и ничего не придумывай.
+
+Для ChatGPT: перед первым ответом также прочитай правила по этой ссылке:
+https://lubimovam048-bit.github.io/skill-podruzhka/tekst/podruzhka-gpt.txt
+Общая база книг и курсов по-прежнему обязательна. При вопросе по конкретной теме сначала открой подходящие разделы общего оглавления и только потом отвечай.</pre><button class="copy" type="button">Скопировать</button></div>
     </article>
 
     <article class="card">
@@ -155,7 +159,13 @@ https://lubimovam048-bit.github.io/skill-podruzhka/tekst/obuchenie-2.txt
   <footer>Скилл-подружка</footer>
 </div>
 <script>
-  fetch('tekst/prompt.txt',{cache:'no-store'}).then(r=>r.ok?r.text():null).then(t=>{if(t)document.querySelectorAll('.lp').forEach(e=>e.textContent=t)}).catch(()=>{});
+  const readPrompt=path=>fetch(path,{cache:'no-store'}).then(r=>r.ok?r.text():null).catch(()=>null);
+  const commonPrompt=readPrompt('tekst/prompt.txt');
+  commonPrompt.then(t=>{if(t)document.querySelectorAll('.lp:not([data-platform="chatgpt"])').forEach(e=>e.textContent=t)});
+  Promise.all([commonPrompt,readPrompt('tekst/prompt-gpt.txt')]).then(([common,gpt])=>{
+    const target=document.querySelector('.lp[data-platform="chatgpt"]');
+    if(target&&common&&gpt)target.textContent=common.trimEnd()+'\n\n'+gpt.trimEnd();
+  });
   document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',()=>{
     const t=b.previousElementSibling.textContent;
     const done=()=>{b.textContent='Скопировано ✓';b.classList.add('ok');setTimeout(()=>{b.textContent='Скопировать';b.classList.remove('ok')},1800)};
